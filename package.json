@@ -1,0 +1,46 @@
+{
+  "name": "@local/dsh-starry-sky",
+  "version": "1.4.3",
+  "type": "module",
+  "description": "Dynamic starry sky for the DSH workspace: Milky Way, constellations, two star motion modes, adjustable meteor series size, frequency and speed, black background, and an in-plugin settings panel.",
+  "license": "MIT",
+  "author": "jetix74",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jetix74/dsh-starry-sky.git"
+  },
+  "homepage": "https://github.com/jetix74/dsh-starry-sky",
+  "bugs": {
+    "url": "https://github.com/jetix74/dsh-starry-sky/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  }
+}

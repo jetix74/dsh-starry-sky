@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Starry sky",
+    "description": "Adds a starry sky on a black DSH workspace with the Milky Way, constellations, two star motion modes (rotation around Polaris or chaotic drift), and shooting stars with adjustable series size (1, 3, or 7 stars), series frequency, and speed. Brightness, motion speed, shooting star settings, parallax, stars, and constellations are adjustable on the plugin page."
+  }
+}
