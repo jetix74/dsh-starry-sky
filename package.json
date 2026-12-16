@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-starry-sky",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "type": "module",
   "description": "Dynamic starry sky for the DSH workspace: Milky Way, constellations, two star motion modes, adjustable meteor series size, frequency and speed, black background, and an in-plugin settings panel.",
   "license": "MIT",
@@ -25,6 +25,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
+    "assets",
+    "screenshots.json",
     "README.md"
   ],
   "dsh": {

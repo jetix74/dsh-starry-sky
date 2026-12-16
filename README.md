@@ -4,6 +4,8 @@
 
 **English overview:** A starry-sky background plugin for DeepSeek Harness (DSH) with the Milky Way, constellations, two star motion modes, and sequential falling-star series. To install, download this repository and use **Plugins → Add plugin** in DSH to select the folder containing `package.json`.
 
+![Превью звёздного неба](assets/preview-1.png)
+
 ## Установка
 
 1. Скачайте репозиторий: нажмите **Code → Download ZIP** и распакуйте архив (или выполните `git clone`).
